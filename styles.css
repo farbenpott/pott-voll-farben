@@ -23,3 +23,5 @@
 .site-header .brand-mark i:nth-child(2){background:#fff}
 .site-header .menu-toggle span{background:#fff}
 @media(max-width:650px){.site-header .main-nav{background:#24563f;border-bottom-color:#ffffff26}}
+
+.gallery-section{background:#e5e5e3}

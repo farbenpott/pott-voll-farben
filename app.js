@@ -141,7 +141,7 @@ function setTheme(theme) {
 function openModal(work) {
   if (!work) return;
   const topics = escapeHtml((work.themen || []).join(' · '));
-  $('#modal-content').innerHTML = `<div class="modal-art ${work.format === 'rund' ? 'rund' : ''}">${imageMarkup(work)}</div><div class="modal-copy"><p class="eyebrow">${topics} · ${escapeHtml(work.material || '')}</p><h2>${escapeHtml(work.title)}</h2><p class="details">Originalgemälde<br>${escapeHtml(work.jahr || '')}${work.groesse ? ` &nbsp;·&nbsp; ${escapeHtml(work.groesse)}` : ''}</p><a href="mailto:c.marczian@outlook.de?subject=${encodeURIComponent(`Anfrage: ${work.title}`)}">Frage zum Werk ↗</a></div>`;
+  $('#modal-content').innerHTML = `<div class="modal-art ${work.format === 'rund' ? 'rund' : ''}">${imageMarkup(work)}</div><div class="modal-copy"><p class="eyebrow">${topics} · ${escapeHtml(work.material || '')}</p><h2>${escapeHtml(work.title)}</h2><p class="details">Originalgemälde<br>${escapeHtml(work.jahr || '')}${work.groesse ? ` &nbsp;·&nbsp; ${escapeHtml(work.groesse)}` : ''}</p><a href="mailto:marcla68@outlook.de?subject=${encodeURIComponent(`Anfrage: ${work.title}`)}">Frage zum Werk ↗</a></div>`;
   $('#art-modal').showModal();
 }
 
