@@ -25,3 +25,5 @@
 @media(max-width:650px){.site-header .main-nav{background:#24563f;border-bottom-color:#ffffff26}}
 
 .gallery-section{background:#e5e5e3}
+
+.about-description{max-width:560px;margin:12px 0 0;color:#e3ebe2;font-size:12px;line-height:1.7}
