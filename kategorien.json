@@ -6,5 +6,5 @@
   { "name": "Porträts", "bild": "bilder/Comic.jpg" },
   { "name": "Abstrakt", "bild": "bilder/Bunt.jpg" },
   { "name": "Natur", "bild": "bilder/Die_Frau_im_Wald.jpg" },
-  { "name": "Surreal", "bild": "bilder/Das_Blaue.jpg" }
-]
+  { "name": "Surreal", "bild": "bilder/Das_Blaue.jpg" },
+{ "name": "Aquarelle", "bild": "bilder/A Schiff braun.jpg" }
