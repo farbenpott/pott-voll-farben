@@ -41,12 +41,5 @@ Speichere das Bild im Ordner `bilder`. Verwende am besten einen kurzen Dateiname
 
 Zwischen zwei Werk-Einträgen steht ein Komma. Hinter dem letzten Eintrag darf kein Komma stehen. Die Anführungszeichen müssen normale doppelte JSON-Anführungszeichen sein.
 
-## Vorschau auf dem eigenen Rechner
 
-Die Galerie lädt `werke.json` nach, deshalb funktioniert die Vorschau nicht zuverlässig, wenn `index.html` direkt per Doppelklick geöffnet wird. Starte stattdessen im Projektordner einen lokalen Webserver, zum Beispiel mit Python:
-
-```powershell
-py -m http.server 8000
 ```
-
-Öffne anschließend `http://localhost:8000` im Browser. Zum Beenden des Servers im Terminal `Strg+C` drücken. Die Galerie lädt `werke.json` und `kategorien.json` automatisch mit.
