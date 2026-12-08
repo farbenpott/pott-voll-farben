@@ -122,7 +122,7 @@
   {
     "title": "Mutter Natur",
     "bild": "bilder/Grüne_Frau.jpg",
-    "themen": ["Porträts", "Akt"],
+    "themen": ["Porträts", "Akt", "Surreal"],
     "material": "Acryl",
     "jahr": 2024,
     "groesse": "120 × 50 cm",
@@ -192,7 +192,7 @@
   {
     "title": "Waldfische",
     "bild": "bilder/Waldfische.jpg",
-    "themen": ["Tiere"],
+    "themen": ["Tiere", "Surreal"],
     "material": "Öl",
     "jahr": 2025,
     "groesse": "40 × 40 cm",
@@ -222,7 +222,7 @@
   {
     "title": "Wahrzeichen",
     "bild": "bilder/Wahrzeichen.jpg",
-    "themen": ["Ruhrpott"],
+    "themen": ["Bergbau und Industrie"],
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "80 × 120 cm",
@@ -302,7 +302,7 @@
   {
     "title": "Cowgirl",
     "bild": "bilder/Cowgirl.jpg",
-    "themen": ["Porträts"],
+    "themen": ["Porträts", "Surreal"],
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "80 × 40 cm",
@@ -433,7 +433,7 @@
     "title": "Hosentasche",
     "bild": "bilder/Hosentasche.jpg",
     "themen": ["Porträts", "Akt"],
-    "material": "Acryl",
+    "material": "Kreide",
     "jahr": 2025,
     "groesse": "80 × 60 cm",
     "format": "hochkant",
@@ -442,7 +442,7 @@
   {
     "title": "Farbenfroher Elefant",
     "bild": "bilder/Farbenfrohe_Elefant.jpg",
-    "themen": ["Tiere"],
+    "themen": ["Tiere", "Surreal"],
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "30 × 40 cm",
