@@ -262,7 +262,7 @@
   {
     "title": "Reizende Frau",
     "bild": "bilder/Reizende_Frau.jpg",
-    "themen": ["Porträts", "Akt"],
+    "themen": ["Porträts", "Kohle und Kreide", "Akt"],
     "material": "Kohle und Kreide",
     "jahr": 2025,
     "groesse": "80 × 40 cm",
@@ -362,7 +362,7 @@
   {
     "title": "Gehen",
     "bild": "bilder/Wandern.jpg",
-    "themen": ["Porträts"],
+    "themen": ["Porträts", "Kohle und Kreide"],
     "material": "Kreide",
     "jahr": 2025,
     "groesse": "14,8 × 21 cm",
@@ -462,7 +462,7 @@
   {
     "title": "Der Spatz",
     "bild": "bilder/Krasser_Vogel.jpg",
-    "themen": ["Tiere"],
+    "themen": ["Tiere", "Kohle und Kreide"],
     "material": "Kohle und Kreide",
     "jahr": 2025,
     "groesse": "14,8 × 21 cm",
