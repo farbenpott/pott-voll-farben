@@ -528,5 +528,55 @@
     "groesse": "21 × 29,7 cm",
     "format": "Hochformat",
     "vorschau": "flowers2"
+      },
+  {
+    "title": "Grenzen",
+    "bild": "bilder/A Mann.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+      },
+  {
+    "title": "Musik",
+    "bild": "bilder/A Musik.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+      },
+  {
+    "title": "Paar",
+    "bild": "bilder/A Paar.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarelle",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+      },
+  {
+    "title": "Schatten",
+    "bild": "bilder/A Schatten.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+      },
+  {
+    "title": "Türen",
+    "bild": "bilder/A Tür.jpg",
+    "themen": ["Porträts"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
   }
 ]
