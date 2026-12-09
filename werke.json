@@ -5,8 +5,8 @@
     "themen": ["Bergbau und Industrie"],
     "material": "Acryl",
     "jahr": 2024,
-    "groesse": "70 × 40 cm",
-    "format": "hochkant",
+    "groesse": "40 × 60 cm",
+    "format": "Hochformat",
     "vorschau": "city"
   },
   {
@@ -16,7 +16,7 @@
     "material": "Acryl",
     "jahr": 2023,
     "groesse": "30 × 40 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "figure"
   },
   {
@@ -36,7 +36,7 @@
     "material": "Acryl",
     "jahr": 2024,
     "groesse": "140 × 60 cm",
-    "format": "querformat",
+    "format": "Querformat",
     "vorschau": "cat"
   },
   {
@@ -65,8 +65,8 @@
     "themen": ["Porträts", "Abstrakt"],
     "material": "Acryl",
     "jahr": 2025,
-    "groesse": "120 × 40 cm",
-    "format": "hochkant",
+    "groesse": "40 × 120 cm",
+    "format": "Hochformat",
     "vorschau": "bird"
   },
   {
@@ -76,17 +76,17 @@
     "material": "Acryl",
     "jahr": 2024,
     "groesse": "25 × 30 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "figure2"
   },
   {
     "title": "Der Schnorchler",
     "bild": "bilder/Der_Schnorchler.jpg",
-    "themen": ["Tiere", "Abstrakt"],
+    "themen": ["Tiere", "Surreal", "Abstrakt"],
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "25 × 30 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "abstract"
   },
   {
@@ -95,8 +95,8 @@
     "themen": ["Natur", "Abstrakt", "Porträts"],
     "material": "Acryl",
     "jahr": 2024,
-    "groesse": "40 × 120 cm",
-    "format": "querformat",
+    "groesse": "20 × 30 cm",
+    "format": "Hochformat",
     "vorschau": "meadow"
   },
   {
@@ -106,7 +106,7 @@
     "material": "Acryl",
     "jahr": 2023,
     "groesse": "30 × 40 cm",
-    "format": "hochformat",
+    "format": "Hochformat",
     "vorschau": "portrait2"
   },
   {
@@ -115,8 +115,8 @@
     "themen": ["Tiere"],
     "material": "Acryl",
     "jahr": 2025,
-    "groesse": "20 × 20 cm",
-    "format": "hochkant",
+    "groesse": "20 × 30 cm",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -125,8 +125,8 @@
     "themen": ["Porträts", "Akt", "Surreal"],
     "material": "Acryl",
     "jahr": 2024,
-    "groesse": "120 × 50 cm",
-    "format": "hochkant",
+    "groesse": "60 × 80 cm",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -136,7 +136,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "60 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -156,7 +156,7 @@
     "material": "Acryl",
     "jahr": 2020,
     "groesse": "60 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -166,17 +166,17 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "25 × 30 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
     "title": "Waldgeist",
     "bild": "bilder/Schüchterne_Frau.jpg",
     "themen": ["Akt", "Surreal", "Natur"],
-    "material": "Acryl gespachtelt",
+    "material": "Acryl",
     "jahr": 2025,
-    "groesse": "120 × 30 cm",
-    "format": "hochkant",
+    "groesse": "30 × 120 cm",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -195,8 +195,8 @@
     "themen": ["Tiere", "Surreal"],
     "material": "Acryl",
     "jahr": 2025,
-    "groesse": "40 × 40 cm",
-    "format": "quadratisch",
+    "groesse": "60 × 40 cm",
+    "format": "Querformat",
     "vorschau": "flowers2"
   },
   {
@@ -226,7 +226,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "120 × 80 cm",
-    "format": "querformat",
+    "format": "Querformat",
     "vorschau": "flowers2"
   },
   {
@@ -234,9 +234,9 @@
     "bild": "bilder/Afrika.jpg",
     "themen": ["Porträts"],
     "material": "Acryl",
-    "jahr": 2025,
-    "groesse": "30 × 40 cm",
-    "format": "hochkant",
+    "jahr": 2026,
+    "groesse": "40 × 60 cm",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -246,7 +246,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "20 × 30 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -256,7 +256,7 @@
     "material": "Aquarell",
     "jahr": 2026,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -266,7 +266,7 @@
     "material": "Kohle und Kreide",
     "jahr": 2025,
     "groesse": "80 × 40 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -276,7 +276,7 @@
     "material": "Aquarell",
     "jahr": 2025,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -286,7 +286,7 @@
     "material": "Acryl",
     "jahr": 2020,
     "groesse": "60 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -296,7 +296,7 @@
     "material": "Acryl",
     "jahr": 2026,
     "groesse": "60 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -305,8 +305,8 @@
     "themen": ["Porträts", "Surreal"],
     "material": "Acryl",
     "jahr": 2025,
-    "groesse": "80 × 40 cm",
-    "format": "hochkant",
+    "groesse": "40 × 80 cm",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -316,7 +316,7 @@
     "material": "Aquarell",
     "jahr": 2025,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -326,7 +326,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "60 × 40 cm",
-    "format": "querformat",
+    "format": "Querformat",
     "vorschau": "flowers2"
   },
   {
@@ -336,7 +336,7 @@
     "material": "Aquarell",
     "jahr": 2025,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -346,7 +346,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "40 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -356,7 +356,7 @@
     "material": "Acryl",
     "jahr": 2020,
     "groesse": "60 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -366,7 +366,7 @@
     "material": "Kreide",
     "jahr": 2025,
     "groesse": "14,8 × 21 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -376,7 +376,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "40 × 60 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -386,17 +386,17 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "100 × 80 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
     "title": "Der König",
     "bild": "bilder/Der_König.jpg",
     "themen": ["Tiere"],
-    "material": "Acryl, gerahmt",
+    "material": "Acryl",
     "jahr": 2025,
     "groesse": "20 × 30 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -406,7 +406,7 @@
     "material": "Aquarell",
     "jahr": 2025,
     "groesse": "14,8 × 21 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -416,7 +416,7 @@
     "material": "Aquarell",
     "jahr": 2025,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -426,7 +426,7 @@
     "material": "Aquarell",
     "jahr": 2026,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -436,7 +436,7 @@
     "material": "Aquarell",
     "jahr": 2026,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -446,7 +446,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "30 × 40 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -456,7 +456,7 @@
     "material": "Aquarell",
     "jahr": 2026,
     "groesse": "21 × 29,7 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -466,7 +466,7 @@
     "material": "Kohle und Kreide",
     "jahr": 2025,
     "groesse": "14,8 × 21 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   },
   {
@@ -476,7 +476,7 @@
     "material": "Acryl",
     "jahr": 2025,
     "groesse": "40 × 60 cm",
-    "format": "hochkant",
+    "format": "Hochformat",
     "vorschau": "flowers2"
   }
 ]
