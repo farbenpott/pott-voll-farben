@@ -301,7 +301,7 @@
   },
   {
     "title": "Amors Tod",
-    "bild": "bilder/Cowgirl.jpg",
+    "bild": "bilder/Amors Tod.jpg",
     "themen": ["Porträts", "Surreal"],
     "material": "Acryl",
     "jahr": 2025,
@@ -577,6 +577,226 @@
     "jahr": 2026,
     "groesse": "21 × 29,7 cm",
     "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Der Leuchtturm",
+    "bild": "bilder/Leuchtturm Acryl.jpg",
+    "themen": ["Porträts"],
+    "material": "Acryl",
+    "jahr": 2026,
+    "groesse": "40 × 60 cm",
+    "format": "Hochformat",
     "vorschau": "flowers2"
+  },
+  {
+    "title": "Kreidewelt",
+    "bild": "bilder/Kreidewelt.jpg",
+    "themen": ["Porträts", "Kohle und Kreide"],
+    "material": "Kreide",
+    "jahr": 2026,
+    "groesse": "29,7 × 42 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Afrika",
+    "bild": "bilder/Afrika Traum.jpg",
+    "themen": ["Porträts"],
+    "material": "Acryl",
+    "jahr": 2026,
+    "groesse": "20 × 30 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Trompete",
+    "bild": "bilder/Trompete.jpg",
+    "themen": ["Porträts", "Kohle und Kreide"],
+    "material": "Kreide",
+    "jahr": 2026,
+    "groesse": "29,7 × 42 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "kleiner Elefant",
+    "bild": "bilder/kleiner Elefant.jpg",
+    "themen": ["Porträts", "Tiere"],
+    "material": "Acryl",
+    "jahr": 2026,
+    "groesse": "30 × 40 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Halde",
+    "bild": "bilder/Halde.jpg",
+    "themen": ["Porträts", "Bergbau und Industrie"],
+    "material": "Acryl",
+    "jahr": 2026,
+    "groesse": "60 × 80 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Flügel geben",
+    "bild": "bilder/Flügel geben.jpg",
+    "themen": ["Tiere", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Bohrhammer",
+    "bild": "bilder/Bohrhammer.jpg",
+    "themen": ["Porträts", "Bergbau und Industrie", "Kohle und Kreide"],
+    "material": "Kreide",
+    "jahr": 2026,
+    "groesse": "42 × 29,7 cm",
+    "format": "Querformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Elefant",
+    "bild": "bilder/Elefant Filz.jpg",
+    "themen": ["Aquarelle", "Tiere"],
+    "material": "Filzstift",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Seifenblase",
+    "bild": "bilder/Seifenblase.jpg",
+    "themen": ["Porträts", "Kohle und Kreide"],
+    "material": "Kreide",
+    "jahr": 2026,
+    "groesse": "29,7 × 42 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Slip",
+    "bild": "bilder/Akt Helga.jpg",
+    "themen": ["Porträts", "Akt"],
+    "material": "Acryl",
+    "jahr": 2010,
+    "groesse": "60 × 80 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Bad Driburg",
+    "bild": "bilder/Bad Driburg.jpg",
+    "themen": ["Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "29,7 × 21 cm",
+    "format": "Querformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Wolken",
+    "bild": "bilder/Akt Regina.jpg",
+    "themen": ["Porträts", "Akt"],
+    "material": "Acryl",
+    "jahr": 2010,
+    "groesse": "80 × 60 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Hoheward",
+    "bild": "bilder/Haldebogen.jpg",
+    "themen": ["Porträts", "Bergbau und Industrie"],
+    "material": "Acryl",
+    "jahr": 2023,
+    "groesse": "20 × 30 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"        
+  },
+  {
+    "title": "Winter",
+    "bild": "bilder/Winter.jpg",
+    "themen": ["Porträts"],
+    "material": "Acryl",
+    "jahr": 2025,
+    "groesse": "40 × 60 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Der Mohn",
+    "bild": "bilder/Mohn schwarz.jpg",
+    "themen": ["Porträts", "Blumen"],
+    "material": "Acryl",
+    "jahr": 2024,
+    "groesse": "30 × 40 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Im Nebel",
+    "bild": "bilder/Akt Nebel.jpg",
+    "themen": ["Porträts", "Akt"],
+    "material": "Acryl",
+    "jahr": 2010,
+    "groesse": "60 × 80 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Gleisarbeiten",
+    "bild": "bilder/Gleisarbeiten.jpg",
+    "themen": ["Porträts", "Bergbau und Industrie"],
+    "material": "Acryk",
+    "jahr": 2024,
+    "groesse": "80 × 60 cm",
+    "format": "Querformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Der Wal",
+    "bild": "bilder/Wal schwarz.jpg",
+    "themen": ["Porträts", "Tiere"],
+    "material": "Acryl",
+    "jahr": 2024,
+    "groesse": "30 × 40 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Totem",
+    "bild": "bilder/Halde Bottrop.jpg",
+    "themen": ["Porträts", "Bergbau und Industrie"],
+    "material": "Acryl",
+    "jahr": 2024,
+    "groesse": "30 × 40 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"      
+  },
+  {
+    "title": "Vase",
+    "bild": "bilder/Vase.jpg",
+    "themen": ["Porträts", "Blumen"],
+    "material": "Acryl",
+    "jahr": 2026,
+    "groesse": "40 × 60 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+  },
+  {
+    "title": "Dschungel",
+    "bild": "bilder/Dschungel.jpg",
+    "themen": ["Porträts", "Akt", "Natur"],
+    "material": "Acryl",
+    "jahr": 2026,
+    "groesse": "30 × 40 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"  
   }
 ]
