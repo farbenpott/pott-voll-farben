@@ -478,5 +478,15 @@
     "groesse": "40 × 60 cm",
     "format": "Hochformat",
     "vorschau": "flowers2"
+  },  
+  {
+    "title": "Leben",
+    "bild": "bilder/A Leben.jpg",
+    "themen": ["Blumen", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
   }
 ]
