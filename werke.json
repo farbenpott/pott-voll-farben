@@ -498,5 +498,35 @@
     "groesse": "40 × 60 cm",
     "format": "Hochformat",
     "vorschau": "flowers2"
+      },
+  {
+    "title": "Goldfisch",
+    "bild": "bilder/A Goldfisch.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+      },
+  {
+    "title": "Regen",
+    "bild": "bilder/A Häuser.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
+      },
+  {
+    "title": "Leuchtturm",
+    "bild": "bilder/A Leuchtturm.jpg",
+    "themen": ["Porträts", "Aquarelle"],
+    "material": "Aquarell",
+    "jahr": 2026,
+    "groesse": "21 × 29,7 cm",
+    "format": "Hochformat",
+    "vorschau": "flowers2"
   }
 ]
