@@ -1,4 +1,4 @@
-const defaultMaterials = ['Öl', 'Acryl', 'Bleistift', 'Aquarell', 'Mischtechnik'];
+const defaultMaterials = ['Acryl', 'Aquarell'];
 const palettes = {
   city: ['#e9b05f', '#e27b50', '#566f64', '#283d3d'],
   figure: ['#e8dfce', '#7b6458', '#b17b67', '#433b39'],
